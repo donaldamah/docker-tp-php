@@ -42,6 +42,7 @@ Remove-Item Env:APP_VERSION, Env:IMAGE_REPO -ErrorAction SilentlyContinue
 | État `unhealthy` | `docker inspect $(docker compose ps -q web) --format "{{json .State.Health}}"` | Sortie du healthcheck |
 | `port is already allocated` | `$env:APP_PORT = "8081"` puis `docker compose up -d` | Port 8080 déjà pris |
 | Mauvaise version affichée | `docker compose config` | `$env:APP_VERSION` encore défini |
+| `denied` à la publication (GitHub Actions) | Journal du job, étape « Publier l'image » | Relancer le job, puis vérifier les droits du package |
 | `Cannot connect to the Docker daemon` | `docker context ls` | Démarrer Docker Desktop |
 
 ## 5. Nettoyer

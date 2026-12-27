@@ -3,6 +3,8 @@
 Mini-application PHP servie par Apache, livrée dans une image Docker versionnée.
 D-CLIC DevOps, semaine 3. Auteur : AMAH-TCHOUTCHOUI Ékué Donald.
 
+Dépôt : https://github.com/donaldamah/docker-tp-php
+
 ## Prérequis
 Docker Desktop (Windows, WSL 2) ou Docker Engine avec Compose v2. Port 8080 libre.
 
