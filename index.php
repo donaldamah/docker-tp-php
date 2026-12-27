@@ -1,0 +1,22 @@
+<?php
+$version = getenv("APP_VERSION") ?: "inconnue";
+$hostname = gethostname();
+?>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>TP Docker PHP</title>
+<style>body{font-family:Arial;margin:3rem;line-height:1.5}
+code{background:#eee;padding:.2rem}</style>
+</head>
+<body>
+<h1>Mon application PHP conteneurisée avec Apache</h1>
+<p>Première version livrée dans une image Docker.</p>
+<p>Version applicative : <strong><?= htmlspecialchars($version) ?></strong></p>
+<p>Conteneur : <code><?= htmlspecialchars($hostname) ?></code></p>
+<p>Date du serveur : <?= date("Y-m-d H:i:s") ?></p>
+<p>Version PHP : <?= phpversion() ?></p>
+<p><a href="info.php">Informations sur l'application</a> | <a href="health.php">État de santé</a></p>
+</body>
+</html>
